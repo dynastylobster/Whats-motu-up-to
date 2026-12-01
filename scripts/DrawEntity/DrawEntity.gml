@@ -15,17 +15,21 @@ if hit and nonhittimer=0 {
 	}
 
 	
-draw_sprite_ext(SpriteA,image_index,int64(draw_x),floor(int64(y)),image_xscale,image_yscale,0,c_white,1);
+
+if SpriteAFlip {draw_sprite_ext(SpriteA,image_index,int64(draw_x),floor(int64(y)),sign(xspeed),image_yscale,0,c_white,1);}
+if !SpriteAFlip {draw_sprite_ext(SpriteA,image_index,int64(draw_x),floor(int64(y)),image_xscale,image_yscale,0,c_white,1);}
 	pal_swap_reset();
-		pal_swap_set(S_EnemyPalHit,PalB,false)
+		pal_swap_set(global.enemypal,PalB,false)
 if SpriteB != noone	{
-		draw_sprite_ext(SpriteB,image_index,int64(draw_x),floor(int64(y)),image_xscale,image_yscale,0,c_white,1);
+		if !SpriteBFlip {draw_sprite_ext(SpriteB,image_index,int64(draw_x),floor(int64(y)),image_xscale,image_yscale,0,c_white,1);}
+		if SpriteBFlip {draw_sprite_ext(SpriteB,image_index,int64(draw_x),floor(int64(y)),sign(xspeed),image_yscale,0,c_white,1);}
 	}
 pal_swap_reset()
 	
-	pal_swap_set(S_EnemyPalHit,PalC,false)
+	pal_swap_set(global.enemypal,PalC,false)
 if SpriteC != noone	{
-		draw_sprite_ext(SpriteC,image_index,int64(draw_x),floor(int64(y)),image_xscale,image_yscale,0,c_white,1);
+		if !SpriteCFlip {draw_sprite_ext(SpriteC,image_index,int64(draw_x),floor(int64(y)),image_xscale,image_yscale,0,c_white,1);}
+		if SpriteCFlip {draw_sprite_ext(SpriteC,image_index,int64(draw_x),floor(int64(y)),sign(xspeed),image_yscale,0,c_white,1);}
 	}
 	
 

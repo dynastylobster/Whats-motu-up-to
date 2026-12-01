@@ -2,6 +2,17 @@
 // You can write your code in this editor
 event_inherited();
 
+
+if MakesParticles != noone {
+	
+	Particle_Timer--
+	
+if Particle_Timer <= 0 {
+	instance_create_depth(Particle_x,Particle_y,depth-2,MakesParticles) 
+	Particle_timer = particletimerold
+	}
+}
+
 age += agerate;
 
 if nonhittimer > 0 {
@@ -21,7 +32,6 @@ if !global.stop {
 
 if knockspeed > 0 knockspeed -= 0.125
 if knockspeed < 0 knockspeed += 0.125
-
 
 
 
@@ -104,8 +114,10 @@ if walking {
 		}
 
 		if place_meeting(x+walkspeed,y,[WALL,WALLTILE]) or place_meeting(x+walkspeed,y,O_Wall) {
+			facing = -facing
 				walkspeed *= -1
 				xspeed = walkspeed
+				
 			}
 		// turn on ledges
 		if hasgravity {
