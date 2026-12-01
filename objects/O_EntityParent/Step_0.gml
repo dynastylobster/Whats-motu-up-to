@@ -3,14 +3,16 @@
 event_inherited();
 
 
-if MakesParticles != noone {
-	
-	Particle_Timer--
-	
-if Particle_Timer <= 0 {
-	instance_create_depth(Particle_x,Particle_y,depth-2,MakesParticles) 
-	Particle_timer = particletimerold
+if MakesParticles != noone and !dead {
+Particle_Timer ++
+if Particle_Timer >= particletimerold {
+
+with (instance_create_depth(x+Particle_x*sign(xspeed),y+Particle_y,depth-1,MakesParticles)) {
+		image_xscale = sign(other.xspeed)
 	}
+Particle_Timer = 0
+}
+
 }
 
 age += agerate;
