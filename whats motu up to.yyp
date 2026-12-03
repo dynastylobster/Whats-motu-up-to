@@ -133,6 +133,7 @@
     {"id":{"name":"O_OnScreenTest","path":"objects/O_OnScreenTest/O_OnScreenTest.yy",},},
     {"id":{"name":"O_Platform","path":"objects/O_Platform/O_Platform.yy",},},
     {"id":{"name":"O_Player","path":"objects/O_Player/O_Player.yy",},},
+    {"id":{"name":"O_PokeTank","path":"objects/O_PokeTank/O_PokeTank.yy",},},
     {"id":{"name":"O_ScoreParticle","path":"objects/O_ScoreParticle/O_ScoreParticle.yy",},},
     {"id":{"name":"O_ScrewParticle","path":"objects/O_ScrewParticle/O_ScrewParticle.yy",},},
     {"id":{"name":"O_Semi","path":"objects/O_Semi/O_Semi.yy",},},

@@ -102,6 +102,7 @@
     {"name":"O_OnScreenTest","order":2,"path":"objects/O_OnScreenTest/O_OnScreenTest.yy",},
     {"name":"O_Platform","order":6,"path":"objects/O_Platform/O_Platform.yy",},
     {"name":"O_Player","order":3,"path":"objects/O_Player/O_Player.yy",},
+    {"name":"O_PokeTank","order":8,"path":"objects/O_PokeTank/O_PokeTank.yy",},
     {"name":"O_ScoreParticle","order":4,"path":"objects/O_ScoreParticle/O_ScoreParticle.yy",},
     {"name":"O_Semi","order":3,"path":"objects/O_Semi/O_Semi.yy",},
     {"name":"O_SliceBlock","order":4,"path":"objects/O_SliceBlock/O_SliceBlock.yy",},
