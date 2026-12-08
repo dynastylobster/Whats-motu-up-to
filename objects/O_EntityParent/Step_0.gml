@@ -55,7 +55,7 @@ if (knockbackChangesDirection && knockspeed != 0) {
 		while grounded and !place_meeting(x,y+1,[WALL,WALLTILE,SEMI,SEMITILE,SLOPE,SLOPETILE]) {
 				y+= 0.25
 			}
-		if place_meeting(x,y+1,[SLOPE,SLOPETILE]) {
+		if place_meeting(x,y+2,[SLOPE,SLOPETILE]) {
 			sloping = true;	
 		} else {sloping = false;}
 		
@@ -111,7 +111,7 @@ if walking {
 	if (xspeed < walkspeed) { xspeed += 0.01; }
 	if (xspeed > walkspeed) { xspeed -= 0.01; }
 	
-	if place_meeting(x,y,[WALL,WALLTILE]) {
+	while place_meeting(x,y,[WALL,WALLTILE,SLOPE,SLOPETILE]) {
 			y-= 0.25
 		}
 
