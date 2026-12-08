@@ -19,8 +19,7 @@
   "height":8,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"b08e9220-1951-4118-b320-a39d868235dd","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"b08e9220-1951-4118-b320-a39d868235dd","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
-    {"$GMImageLayer":"","%Name":"a7fd4022-9e4f-484b-a513-0b2caf46e3f1","blendMode":0,"displayName":"default","isLocked":false,"name":"a7fd4022-9e4f-484b-a513-0b2caf46e3f1","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"4ca8141b-2527-4e1a-b826-36072da4971c","blendMode":0,"displayName":"default","isLocked":false,"name":"4ca8141b-2527-4e1a-b826-36072da4971c","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"S_EnemyPal1",
   "nineSlice":null,

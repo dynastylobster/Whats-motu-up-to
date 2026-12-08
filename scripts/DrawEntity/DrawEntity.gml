@@ -6,8 +6,9 @@
 function DrawEntity(){
 	
 	if !hit {
-	pal_swap_set(global.enemypal,currentpal+brightoffset,false)
+	pal_swap_set(global.enemypal,currentpal,false)
 	}
+	
 if hit and nonhittimer=0 {
 	currentpal--;
 	currentpal = clamp(currentpal,1,8);
