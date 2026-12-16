@@ -36,7 +36,7 @@ if Cycletick >= CycleLength {
 		CycleScript();
 	}
 if CurrentCycle >= CycleQuantity {
-		CurrentCycle = 0;
+		CurrentCycle = CycleStart;
 	}
 
 }

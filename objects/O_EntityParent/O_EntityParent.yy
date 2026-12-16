@@ -94,6 +94,7 @@
     {"$GMObjectProperty":"v2","%Name":"CycleQuantity","filters":[],"listItems":[],"multiselect":false,"name":"CycleQuantity","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"1","varType":1,},
     {"$GMObjectProperty":"v2","%Name":"CurrentCycle","filters":[],"listItems":[],"multiselect":false,"name":"CurrentCycle","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0.0","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"CycleScript","filters":[],"listItems":[],"multiselect":false,"name":"CycleScript","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"CycleEventBase","path":"scripts/CycleEventBase/CycleEventBase.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"CycleEventBase","varType":5,},
+    {"$GMObjectProperty":"v2","%Name":"CycleStart","filters":[],"listItems":[],"multiselect":false,"name":"CycleStart","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
