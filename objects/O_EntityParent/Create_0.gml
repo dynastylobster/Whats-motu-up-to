@@ -16,3 +16,4 @@ movementFacing = facing;
 age = 0;
 starty = y 
 startx = x
+Cycletick = 0

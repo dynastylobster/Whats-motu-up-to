@@ -41,7 +41,7 @@
         "\"Fixed\"",
         "\"Dynamic\"",
       ],"multiselect":false,"name":"AspectRatioMode","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"Fixed\"","varType":6,},
-    {"$GMObjectProperty":"v2","%Name":"DefaultViewWidth","filters":[],"listItems":[],"multiselect":false,"name":"DefaultViewWidth","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"320","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"DefaultViewWidth","filters":[],"listItems":[],"multiselect":false,"name":"DefaultViewWidth","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"426","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"DefaultViewHeight","filters":[],"listItems":[],"multiselect":false,"name":"DefaultViewHeight","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"240","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"FilterMode","filters":[],"listItems":[
         "\"Sharp Bilinear\"",
@@ -56,7 +56,7 @@
         "[16,9]",
         "[4,3]",
         "[16,10]",
-      ],"multiselect":false,"name":"FixedRatio","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"[4,3]","varType":6,},
+      ],"multiselect":false,"name":"FixedRatio","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"[16,9]","varType":6,},
     {"$GMObjectProperty":"v2","%Name":"OutOfScreenBuffer","filters":[],"listItems":[],"multiselect":false,"name":"OutOfScreenBuffer","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"16","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"TargFPS","filters":[],"listItems":[],"multiselect":false,"name":"TargFPS","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"60","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"TilesetWidth","filters":[],"listItems":[],"multiselect":false,"name":"TilesetWidth","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"16","varType":1,},

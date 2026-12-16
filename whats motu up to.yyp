@@ -247,6 +247,7 @@
     {"id":{"name":"__InputVibrateSystem","path":"scripts/__InputVibrateSystem/__InputVibrateSystem.yy",},},
     {"id":{"name":"BreakSliceBlock","path":"scripts/BreakSliceBlock/BreakSliceBlock.yy",},},
     {"id":{"name":"CheckOnscreen","path":"scripts/CheckOnscreen/CheckOnscreen.yy",},},
+    {"id":{"name":"CycleEventBase","path":"scripts/CycleEventBase/CycleEventBase.yy",},},
     {"id":{"name":"DebugShowVariables","path":"scripts/DebugShowVariables/DebugShowVariables.yy",},},
     {"id":{"name":"DrawEntity","path":"scripts/DrawEntity/DrawEntity.yy",},},
     {"id":{"name":"GenerateHitBox","path":"scripts/GenerateHitBox/GenerateHitBox.yy",},},

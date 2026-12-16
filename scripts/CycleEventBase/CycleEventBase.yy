@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CycleEventBase",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CycleEventBase",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

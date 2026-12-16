@@ -15,6 +15,7 @@ Particle_Timer = 0
 
 }
 
+if !global.stop {
 age += agerate;
 
 if nonhittimer > 0 {
@@ -27,10 +28,24 @@ nonhittimer--
 	if MoveSineHorizontal != 0 {
 		x = startx + (sin(age)) *MoveSineHorizontal
 		}
+		// enemy behaviour cycles
+Cycletick +=1 
+if Cycletick >= CycleLength {
+		CurrentCycle += 1;
+		Cycletick = 0;
+		CycleScript();
+	}
+if CurrentCycle >= CycleQuantity {
+		CurrentCycle = 0;
+	}
+
+}
+
 
 
 if isenemy {
 if !global.stop {
+	
 
 if knockspeed > 0 knockspeed -= 0.125
 if knockspeed < 0 knockspeed += 0.125

@@ -1,5 +1,6 @@
 /// @description Insert description here
 // You can write your code in this editor
+event_inherited();
 pal = choose(0,1,2,3);
 currentpal = choose(0,1,2,3);
 initialpalette = currentpal;

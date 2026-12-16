@@ -196,6 +196,7 @@
     {"name":"__InputVibrateSystem","order":6,"path":"scripts/__InputVibrateSystem/__InputVibrateSystem.yy",},
     {"name":"BreakSliceBlock","order":7,"path":"scripts/BreakSliceBlock/BreakSliceBlock.yy",},
     {"name":"CheckOnscreen","order":2,"path":"scripts/CheckOnscreen/CheckOnscreen.yy",},
+    {"name":"CycleEventBase","order":18,"path":"scripts/CycleEventBase/CycleEventBase.yy",},
     {"name":"DebugShowVariables","order":17,"path":"scripts/DebugShowVariables/DebugShowVariables.yy",},
     {"name":"DrawEntity","order":6,"path":"scripts/DrawEntity/DrawEntity.yy",},
     {"name":"GenerateHitBox","order":4,"path":"scripts/GenerateHitBox/GenerateHitBox.yy",},
