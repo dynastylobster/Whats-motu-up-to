@@ -397,6 +397,7 @@
     {"name":"SliceAnimation","order":14,"path":"scripts/SliceAnimation/SliceAnimation.yy",},
     {"name":"SwitchRatio","order":1,"path":"scripts/SwitchRatio/SwitchRatio.yy",},
     {"name":"SwitchScale","order":3,"path":"scripts/SwitchScale/SwitchScale.yy",},
+    {"name":"WhenHitMenaceOrb","order":20,"path":"scripts/WhenHitMenaceOrb/WhenHitMenaceOrb.yy",},
     {"name":"shd_pal_html_surface","order":1,"path":"shaders/shd_pal_html_surface/shd_pal_html_surface.yy",},
     {"name":"shd_pal_swapper","order":2,"path":"shaders/shd_pal_swapper/shd_pal_swapper.yy",},
     {"name":"Snd_Dink","order":1,"path":"sounds/Snd_Dink/Snd_Dink.yy",},

@@ -1,27 +1,15 @@
 function CycleMenaceOrb(){
 	switch CurrentCycle {
 		case 0:  {	
-			if place_meeting(x,y+yspeed+1,[WALL,WALLTILE,SLOPE,SLOPETILE]) {
-					yspeed = -3
+			if place_meeting(x,y+yspeed+2,[WALL,WALLTILE,SLOPE,SLOPETILE]) {
+					yspeed = -2
 				}
+			if place_meeting(x+xspeed*1.25,y,[WALL,WALLTILE,SLOPE,SLOPETILE]) {
+				xspeed *= -1
 			}
-		if hit {
-			CurrentCycle = 1
 		}
-			
 		break;
-		case 1:  {	
-				walking = true
-				if place_meeting(x,y+yspeed+1,[WALL,WALLTILE,SLOPE,SLOPETILE]) {
-				
-				yspeed = -3
-				}
-				
-				if place_meeting(x+xspeed,y,[WALL,WALLTILE]) {
-				xspeed *= -1	
-				}
-			
-			}
+		case 1:  {			}
 		break;
 		case 2:  {			}
 		break;

@@ -463,6 +463,7 @@
     {"id":{"name":"SliceAnimation","path":"scripts/SliceAnimation/SliceAnimation.yy",},},
     {"id":{"name":"SwitchRatio","path":"scripts/SwitchRatio/SwitchRatio.yy",},},
     {"id":{"name":"SwitchScale","path":"scripts/SwitchScale/SwitchScale.yy",},},
+    {"id":{"name":"WhenHitMenaceOrb","path":"scripts/WhenHitMenaceOrb/WhenHitMenaceOrb.yy",},},
     {"id":{"name":"WindowSizeCall","path":"scripts/WindowSizeCall/WindowSizeCall.yy",},},
     {"id":{"name":"shd_pal_html_sprite","path":"shaders/shd_pal_html_sprite/shd_pal_html_sprite.yy",},},
     {"id":{"name":"shd_pal_html_surface","path":"shaders/shd_pal_html_surface/shd_pal_html_surface.yy",},},

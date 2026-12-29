@@ -11,6 +11,9 @@ function HitAnyone(){
 		}
 */
 if instance_exists(O_AttackParent) {
+	if object_index != O_SliceBlock {
+	if WhenHit != noone then {WhenHit();}
+	}
 		var attack = instance_nearest(x,y,O_AttackParent)
 		if attack.active {
 			if attack.willdamage = true {

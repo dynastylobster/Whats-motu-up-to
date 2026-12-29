@@ -69,3 +69,7 @@ if place_meeting(x,y-2,O_Player){
 	    O_Player.x += xspeed
 		O_Player.x = int64(O_Player.x)
 	}*/
+	
+if place_meeting(x,y-(abs(yspeed))-1,[WALL,WALLTILE]) {
+		yspeed = 0.5
+	}

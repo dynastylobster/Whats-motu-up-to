@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"WhenHitMenaceOrb",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"WhenHitMenaceOrb",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
