@@ -28,6 +28,8 @@ nonhittimer--
 	if MoveSineHorizontal != 0 {
 		x = startx + (sin(age)) *MoveSineHorizontal
 		}
+		
+		
 		// enemy behaviour cycles
 Cycletick +=1 
 if Cycletick >= CycleLength {
